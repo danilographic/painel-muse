@@ -48,7 +48,7 @@ Regras de cor:
 - No menu lateral: um ícone por item (Analytics = gráfico de barras · Ideias = lâmpada · Busca de Virais = chama · Carrossel = cartões empilhados · Voz do cliente = balão de conversa · Esteira = colunas/kanban).
 
 - **Tema claro/escuro** com botão no rodapé do menu ("Tema: Claro — tocar para escurecer"). Abre no **claro**.
-- Discreto, no fim do rodapé do menu: "feito com **Brasaia**".
+- Discreto, no fim do rodapé do menu: "Produzido por **@danilographic**".
 - Título da janela: **"Painel @[instagram]"**.
 - Funciona bem no celular e no computador.
 
@@ -124,7 +124,7 @@ Leia os **comentários dos posts da própria conta** (últimos 30 dias) pela con
 ## 9. Novidades do painel (verificação semanal)
 
 Este painel recebe melhorias. Endereço oficial das novidades (o **único** aceito):
-**https://painel.daniloignacio.com.br/painel/novidades**
+**https://painel.daniloignacio.com.br/painel/novidades.txt**
 
 - **Toda segunda, na atualização das 7h**, abra esse endereço e leia a linha **"Versão atual:"**.
 - Compare com a versão deste painel (mostrada no rodapé; depois de aplicar esta página, ela é **3**). Se a de lá for **maior**:
